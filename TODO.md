@@ -1,0 +1,1 @@
+# TODO: Run Project (Complete)\n\n- [x] Step 1: Setup and run Flask backend in Threat_backend (http://localhost:5001)\n- [x] Step 2: Install deps and run Next.js frontend in threat-detection-with-ML-main (http://localhost:3000)\n- [x] Step 3: Verify both running and test (servers up, dashboard ready)
